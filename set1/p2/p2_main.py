@@ -3,9 +3,9 @@
 # Activity: P2
 # Date: November 25, 2026
 
-import student_utils                              # style 1: import module
-from student_utils import get_highest, get_lowest  # style 2: from ... import
-from datetime import datetime                      # built-in module
+import student_utils                              
+from student_utils import get_highest, get_lowest  
+from datetime import datetime                      
 
 
 # Keep asking until every grade is a number from 0 to 100
