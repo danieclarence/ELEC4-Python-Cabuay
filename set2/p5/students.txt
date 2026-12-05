@@ -1,0 +1,5 @@
+23-LN-4800|Danica A. Cabuay|BSIT-IV-B|92.0
+23-LN-4801|Kyle S. Paulo|BSIT-IV-B|88.0
+23-LN-4802|Carla D. Cruz|BSIT-IV-B|79.0
+23-LN-4803|Dan T. Lee|BSIT-IV-B|85.0
+23-LN-4804|Ricky T. Humilde|BSIT-IV-B|92.0
