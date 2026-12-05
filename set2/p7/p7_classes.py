@@ -3,6 +3,7 @@
 # Activity: P7
 # Date: December 4, 2026
 
+# Subject: stores the code and title of one subject
 class Subject:
     def __init__(self, code, title):
         self.code = code
@@ -12,6 +13,7 @@ class Subject:
         return f"{self.code} - {self.title}"
 
 
+# Student: the grade is private (__grade), so it can only be changed through set_grade()
 class Student:
     school = "College of Computing Sciences"  # class variable shared by all students
 
@@ -40,6 +42,7 @@ class Student:
         print(f"{self.student_id} | {self.name} | Grade: {self.get_grade()} | {Student.school}")
 
 
+# Section: holds many students and subjects, and computes the class average
 class Section:
     def __init__(self, name):
         self.name = name
@@ -71,9 +74,9 @@ def main():
     section = Section("IV-BSIT B")
 
     # Create three student objects
-    s1 = Student("23-LN-4800", "Kyle S. Paulo", 88)
-    s2 = Student("23-LN-4801", "Ricky T. Humilde", 92)
-    s3 = Student("23-LN-4802", "Carla D. Cruz", 79)
+    s1 = Student("2026-001", "Ana Reyes", 88)
+    s2 = Student("2026-002", "Ben Santos", 92)
+    s3 = Student("2026-003", "Carla Dela Cruz", 79)
     for student in (s1, s2, s3):
         section.add_student(student)
 
@@ -83,11 +86,11 @@ def main():
     section.list_students()
     section.list_subjects()
 
-    print("\nUpdating Ricky T. Humilde...")
-    s2.update_info("Ricky T. Humilde Jr.")
+    print("\nUpdating Ben Santos...")
+    s2.update_info("Benjamin Santos")
     s2.set_grade(95)
 
-    print("\nTrying to set an invalid grade (150) for Kyle S. Paulo...")
+    print("\nTrying to set an invalid grade (150) for Ana Reyes...")
     try:
         s1.set_grade(150)
     except ValueError as error:
