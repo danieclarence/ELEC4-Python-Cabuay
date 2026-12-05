@@ -50,8 +50,3 @@ if __name__ == "__main__":
     main()
 
 
-# Inheritance and polymorphism: Student and Teacher inherit name and age from Person,
-# and each calls super().__init__() before adding its own attribute. Both override
-# introduce(), so each class gives a different message. The loop calls introduce()
-# on every object in one list without checking its type. Python runs the version
-# that belongs to each object, which is polymorphism.
